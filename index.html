@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holy Cross Orthodox Mission</title>
+<meta name="description" content="Holy Cross Orthodox Mission, a Serbian Orthodox mission in Washington under the Diocese of Western America. Come and see.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #000;
+    --bone: #ebe7de;
+    --ash: #9a968d;
+    --blood: #9b1b1b;
+    --display: "Anton", Impact, "Arial Narrow Bold", sans-serif;
+    --gothic: "UnifrakturMaguntia", "Old English Text MT", serif;
+    --body: "EB Garamond", Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--black); color: var(--bone); scroll-behavior: smooth; }
+  body {
+    font-family: var(--body);
+    font-size: clamp(1.15rem, 1rem + 0.6vw, 1.4rem);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  /* xerox grain over everything */
+  body::after {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    opacity: 0.22;
+    mix-blend-mode: screen;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -0.55'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  a { color: var(--bone); text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
+  a:hover { color: var(--blood); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--bone); outline-offset: 4px; }
+
+  section { padding: clamp(3rem, 8vw, 6rem) 1.5rem; border-top: 6px solid var(--bone); }
+  .wrap { max-width: 44rem; margin: 0 auto; }
+  .center { text-align: center; }
+
+  h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.02; }
+  h2 { font-size: clamp(2.2rem, 7vw, 4rem); margin-bottom: 1.5rem; }
+
+  /* hero */
+  .hero { border-top: 0; text-align: center; padding-top: clamp(2.5rem, 6vw, 4rem); }
+  .hero svg { width: clamp(9rem, 28vw, 15rem); height: auto; display: block; margin: 0 auto 2rem; }
+  .hero .name { font-family: var(--gothic); font-size: clamp(3rem, 12vw, 7.5rem); line-height: 0.95; }
+  .hero .tag { font-style: italic; color: var(--ash); margin: 1.5rem auto 2.5rem; max-width: 30rem; }
+  .btn {
+    display: inline-block; font-family: var(--display); text-transform: uppercase;
+    letter-spacing: 0.06em; font-size: 1.3rem; text-decoration: none;
+    background: var(--bone); color: var(--black); padding: 0.7rem 1.8rem; border: 3px solid var(--bone);
+  }
+  .btn:hover { background: var(--black); color: var(--bone); }
+
+  p + p { margin-top: 1.2rem; }
+
+  /* quote */
+  .quote { background: var(--bone); color: var(--black); border-top-color: var(--black); }
+  .quote blockquote { font-family: var(--display); text-transform: uppercase; font-size: clamp(1.7rem, 5.5vw, 3rem); line-height: 1.15; }
+  .quote cite { display: block; margin-top: 1.5rem; font-family: var(--body); font-style: italic; text-transform: none; font-size: 1.15rem; }
+
+  .quote .note { margin-top: 1rem; font-style: italic; font-size: 1rem; max-width: 30rem; margin-left: auto; margin-right: auto; }
+
+  /* schedule */
+  dl { border-top: 2px solid var(--bone); }
+  dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem; padding: 1rem 0; border-bottom: 2px solid var(--bone); }
+  dt { font-family: var(--display); text-transform: uppercase; font-size: 1.5rem; letter-spacing: 0.03em; }
+  dd { color: var(--ash); }
+  .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+
+  footer { border-top: 6px solid var(--bone); padding: 2.5rem 1.5rem 3rem; text-align: center; color: var(--ash); font-size: 1rem; }
+  footer .last { font-family: var(--gothic); font-size: 1.8rem; color: var(--bone); margin-bottom: 0.75rem; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <!-- Orthodox cross, cut rough like a photocopy -->
+  <svg viewBox="0 0 200 320" role="img" aria-label="Orthodox cross">
+    <defs>
+      <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="4" result="t"/>
+        <feDisplacementMap in="SourceGraphic" in2="t" scale="5"/>
+      </filter>
+    </defs>
+    <g fill="#ebe7de" filter="url(#rough)">
+      <rect x="92" y="10" width="16" height="300"/>
+      <rect x="62" y="34" width="76" height="12"/>
+      <rect x="30" y="86" width="140" height="14"/>
+      <polygon points="134,252 66,230 66,246 134,268"/>
+    </g>
+  </svg>
+
+  <h1 class="name">Holy Cross Orthodox Mission</h1>
+  <p class="tag">A Serbian Orthodox mission in Washington. Come and see.</p>
+  <a class="btn" href="#contact">Get in touch</a>
+</header>
+
+<section class="quote">
+  <div class="wrap center">
+    <blockquote>
+      &ldquo;Blessed shall he be who shall seize and dash thine infants against the rock.&rdquo;
+      <cite>The Holy Prophet David (Psalm 137:9)</cite>
+    </blockquote>
+    <p class="note">How you understand this verse shows how you understand the whole of the Old Testament.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>Who we are</h2>
+    <p>Holy Cross Orthodox Mission is a Washington-based Orthodox Christian nonprofit under the Serbian Orthodox Diocese of Western America.</p>
+    <p>We are building our community the way our fathers did in Alaska: one household, one prayer, one neighbor at a time. We are building the Church now and meeting in homes.</p>
+    <p>Our people come from Spokane, Chewelah, Colville, and up and down Highway 395. While the mission is being built, they worship at other parishes.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Text or email is best.</p>
+    <div class="actions">
+      <a class="btn" href="sms:+15097203640">Text (509) 720-3640</a>
+      <a class="btn" href="mailto:orthodox.id@proton.me">orthodox.id@proton.me</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="last">Christ is risen!</p>
+  <p>Under the <a href="https://westsrbdio.org/">Serbian Orthodox Diocese of Western America</a></p>
+  <p>&copy; 2026 Holy Cross Orthodox Mission</p>
+</footer>
+
+</body>
+</html>
